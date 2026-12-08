@@ -1,17 +1,17 @@
 // =======================================================
 // WEBSITE NAME (NICKNAME)
 // =======================================================
-var website_name = "ariyanbottopup";
+var website_name = "ARIYAN BOT TOP UP";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
 // =======================================================
-var telegram_channel_link = "https://t.me/OFFICAL_TIPS_BD
+var telegram_channel_link = "https://t.me/ariyanbottopupchannel
 
 // =======================================================
 // TELEGRAM GROUP LINK
 // =======================================================
-var telegram_group_link = "https://t.me/OFFICAL_TIPS_BD_GROUP
+var telegram_group_link = "https://t.me/ariyanbottopup
 
 // =======================================================
 // YOUTUBE CHANNEL LINK
